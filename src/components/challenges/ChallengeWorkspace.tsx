@@ -1,7 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Challenge } from '@/data/challenges';
 import { CodeEditor } from '../learning/CodeEditor';
-import { InkCard } from '../ui/InkCard';
 import { InkButton } from '../ui/InkButton';
 import { ChevronLeft, Play, RotateCcw, Check, X, GripHorizontal } from 'lucide-react';
 import { motion } from 'framer-motion';
@@ -33,7 +32,7 @@ export const ChallengeWorkspace: React.FC<ChallengeWorkspaceProps> = ({ challeng
   }, [challenge.id, challenge.starterCode]);
 
   // Dragging logic
-  const handleMouseDown = (e: React.MouseEvent) => {
+  const handleMouseDown = () => {
     isDragging.current = true;
     document.body.style.cursor = 'row-resize';
     document.body.style.userSelect = 'none'; // Prevent text selection while dragging

@@ -1,6 +1,6 @@
 import { Language } from '@/store';
 
-export type TranslationKey = 
+export type TranslationKey =
   | 'app.title'
   | 'app.subtitle'
   | 'nav.curriculum'
@@ -30,7 +30,8 @@ export type TranslationKey =
   | 'challenge.reset_code'
   | 'challenge.running'
   | 'challenge.solved'
-  | 'challenge.failed';
+  | 'challenge.failed'
+  | 'error.lesson_load_failed';
 
 const en: Record<TranslationKey, string> = {
   'app.title': 'Ink Wash C Learning',
@@ -63,6 +64,7 @@ const en: Record<TranslationKey, string> = {
   'challenge.running': 'Running...',
   'challenge.solved': 'Challenge Solved!',
   'challenge.failed': 'Tests Failed',
+  'error.lesson_load_failed': 'Content load failed',
 };
 
 const zh: Record<TranslationKey, string> = {
@@ -96,6 +98,7 @@ const zh: Record<TranslationKey, string> = {
   'challenge.running': '运行中...',
   'challenge.solved': '挑战完成！',
   'challenge.failed': '测试失败',
+  'error.lesson_load_failed': '内容加载失败',
 };
 
 export const translations = { en, zh };

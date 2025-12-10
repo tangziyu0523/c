@@ -2,7 +2,7 @@ import React from 'react';
 import { challenges } from '@/data/challenges';
 import { InkCard } from '../ui/InkCard';
 import { CalligraphyHeader } from '../ui/CalligraphyHeader';
-import { Swords, Star, Lock } from 'lucide-react';
+import { Swords } from 'lucide-react';
 import { useAppStore } from '@/store';
 import { useTranslation } from '@/i18n/translations';
 
