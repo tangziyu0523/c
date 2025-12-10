@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useMemo } from 'react';
 import { AppShell } from '@/components/layout/AppShell';
 import { Sidebar } from '@/components/layout/Sidebar';
 import { InkCard } from '@/components/ui/InkCard';
@@ -111,11 +111,11 @@ function App() {
   }
 
   // Prepare localized practice levels
-  const localizedPracticeLevels = currentLesson.practiceLevels.map(level => ({
+  const localizedPracticeLevels = useMemo(() => currentLesson.practiceLevels.map(level => ({
     ...level,
     label: level.label[language],
     hints: level.hints[language]
-  }));
+  })), [currentLesson.practiceLevels, language]);
 
   return (
     <AppShell sidebar={<Sidebar />}>
